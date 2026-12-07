@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>Trending colours · Urvish &amp; Riya</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Great+Vibes&family=Inter:wght@400;500;600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet" />
+<style>
+  * { box-sizing: border-box; }
+  body { font-variant-numeric: lining-nums; margin: 0; font-family: Inter, system-ui, sans-serif; background: #efe9e4; color: #2b2124; }
+  header { text-align: center; padding: 2.2rem 1rem 0.6rem; }
+  header h1 { margin: 0; font-family: "Cormorant Garamond", serif; font-weight: 500; font-size: clamp(2rem, 7vw, 3rem); }
+  header p { margin: 0.4rem auto 0; max-width: 34rem; color: #6b5e60; font-size: 0.92rem; line-height: 1.5; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(17.5rem, 1fr)); gap: 2rem 1.4rem; max-width: 80rem; margin: 1.6rem auto 3rem; padding: 0 1rem; }
+  .opt h2 { margin: 0 0 0.2rem; font-size: 1.05rem; font-weight: 600; }
+  .opt h2 span { display: inline-grid; place-items: center; min-width: 1.6rem; padding: 0 .3rem; border-radius: 99px; height: 1.6rem; margin-right: 0.4rem; border-radius: 50%; background: #2b2124; color: #fff; font-size: 0.8rem; }
+  .opt .why { margin: 0 0 0.8rem; font-size: 0.82rem; color: #6b5e60; line-height: 1.45; }
+  .sw { display: flex; gap: 0.4rem; margin-bottom: 0.9rem; }
+  .sw i { flex: 1; height: 2.4rem; border-radius: 0.6rem; box-shadow: inset 0 0 0 1px rgba(0,0,0,.08); position: relative; }
+  .sw i b { position: absolute; left: 0; right: 0; bottom: -1.15rem; font-size: 0.6rem; font-weight: 500; font-style: normal; color: #6b5e60; text-align: center; }
+  .phone { margin-top: 1.6rem; border-radius: 2rem; overflow: hidden; border: 6px solid #1d1719; box-shadow: 0 30px 50px -30px rgba(0,0,0,.5); background: var(--paper); }
+
+  /* hero */
+  .hero { position: relative; padding: 1.6rem 1.1rem 2.2rem; text-align: center; color: var(--on); background:
+      radial-gradient(circle at 15% 0%, var(--glow1), transparent 55%),
+      radial-gradient(circle at 100% 60%, var(--glow2), transparent 50%), var(--bg);
+    border-radius: 0 0 50% 50% / 0 0 1.6rem 1.6rem; }
+  .bless { font-family: "Tiro Devanagari Hindi", serif; font-size: 0.95rem; color: var(--accent); }
+  .kick { margin: 1.1rem 0 0.2rem; font-size: 0.5rem; letter-spacing: 0.4em; text-transform: uppercase; opacity: 0.75; }
+  .names { font-family: "Cormorant Garamond", serif; line-height: 0.85; letter-spacing: -0.03em; }
+  .names .a { display: block; text-align: left; font-style: italic; font-size: 4.4rem; color: var(--on); }
+  .names .b { display: block; text-align: right; font-size: 4.4rem; background: var(--foil); -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: 0.1em; }
+  .names em { font-family: "Great Vibes", cursive; font-style: normal; font-size: 2.6rem; color: var(--accent); position: relative; top: -0.2rem; margin-right: 0.3rem; }
+  .seal { width: 4.2rem; height: 4.2rem; margin: 1rem auto 0; display: grid; place-items: center; border-radius: 50%; border: 1px dashed var(--accent); }
+  .seal span { width: 2.7rem; height: 2.7rem; display: grid; place-items: center; border-radius: 50%; background: var(--medal); color: var(--medalText); font-family: "Cormorant Garamond", serif; font-style: italic; font-size: 0.9rem; border: 1px solid var(--accent); }
+  .parents { display: grid; grid-template-columns: 1fr 1px 1fr; gap: 0.6rem; margin-top: 1rem; font-family: "Cormorant Garamond", serif; font-size: 0.78rem; line-height: 1.3; opacity: 0.85; }
+  .parents b { display: block; font-family: Inter, sans-serif; font-size: 0.48rem; letter-spacing: 0.3em; color: var(--accent); margin-bottom: 0.2rem; }
+  .parents i { background: var(--accent); opacity: 0.5; }
+  .scratch { margin-top: 1.1rem; padding: 0.3rem; border-radius: 0.9rem; border: 1px solid var(--line); }
+  .scratch div { padding: 1.1rem 0.6rem; border-radius: 0.7rem; background: var(--foil); color: var(--foilText); font-size: 0.55rem; font-weight: 600; letter-spacing: 0.35em; }
+  .scratch div small { display: block; margin-top: 0.2rem; font-family: "Cormorant Garamond", serif; font-style: italic; letter-spacing: 0; font-size: 0.8rem; font-weight: 400; }
+
+  /* lower page */
+  .page { padding: 1.4rem 1rem 1.6rem; color: var(--ink); }
+  .eyebrow { text-align: center; font-size: 0.5rem; letter-spacing: 0.4em; color: var(--wine); font-weight: 600; }
+  .title { text-align: center; font-family: "Cormorant Garamond", serif; font-size: 2rem; margin: 0.2rem 0 0.9rem; color: var(--ink); }
+  .title em { background: var(--foilInk, var(--foil)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .tile { padding: 1rem; border-radius: 1.1rem; color: var(--on); background: radial-gradient(circle at 0 0, var(--glow1), transparent 60%), var(--bg); border: 1px solid var(--line); }
+  .tile .lab { font-size: 0.48rem; letter-spacing: 0.3em; color: var(--accent); font-weight: 600; }
+  .tile .row { display: flex; align-items: center; gap: 0.8rem; }
+  .tile .day { font-family: "Cormorant Garamond", serif; font-size: 4rem; line-height: 0.9; background: var(--foil); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .tile .mon { font-family: "Cormorant Garamond", serif; font-style: italic; font-size: 1.5rem; }
+  .tile .mon small { display: block; font-family: Inter, sans-serif; font-style: normal; font-size: 0.55rem; letter-spacing: 0.4em; opacity: 0.7; }
+  .tile .time { margin-top: 0.6rem; font-family: "Cormorant Garamond", serif; font-size: 1.2rem; }
+  .btn { display: inline-block; margin-top: 0.8rem; padding: 0.55rem 1rem; border-radius: 99px; background: var(--foil); color: var(--foilText); font-size: 0.55rem; font-weight: 700; letter-spacing: 0.15em; }
+  .prog { margin-top: 0.8rem; display: grid; gap: 0.4rem; }
+  .prog div { display: flex; gap: 0.6rem; align-items: baseline; padding: 0.55rem 0.8rem; border-radius: 0.8rem; background: var(--card); border: 1px solid var(--line2); font-family: "Cormorant Garamond", serif; font-size: 1rem; color: var(--ink); }
+  .prog b { font-family: Inter, sans-serif; font-size: 0.55rem; color: var(--wine); letter-spacing: 0.1em; }
+
+  .t1 { --bg:#f4f1ea;--glow1:rgba(109,31,58,.10);--glow2:rgba(185,150,110,.18);--on:#3d1424;--accent:#8a2d4a;--foil:linear-gradient(100deg,#5a1630,#8a2d4a 40%,#b5566f 55%,#6d1f3a 85%);--foilText:#fbf7f2;--foilInk:linear-gradient(100deg,#5a1630,#8a2d4a 50%,#6d1f3a);--medal:#6d1f3a;--medalText:#f4f1ea;--line:rgba(109,31,58,.25);--paper:#f4f1ea;--ink:#3d1424;--wine:#6d1f3a;--card:#fff;--line2:#e6ddd3; }
+  .t2 { --bg:#5a1730;--glow1:rgba(150,60,95,.5);--glow2:rgba(185,211,232,.35);--on:#f5f8fb;--accent:#b9d3e8;--foil:linear-gradient(100deg,#8fa9c2,#d5e5f2 35%,#ffffff 50%,#a9c3da 80%);--foilText:#3d0f20;--foilInk:linear-gradient(100deg,#5a1730,#6f8fb0 60%,#5a1730);--medal:#7a2442;--medalText:#eef5fb;--line:rgba(185,211,232,.4);--paper:#f3f6f9;--ink:#3d0f20;--wine:#5a1730;--card:#e3edf6;--line2:#c9dbea; }
+  .t3 { --bg:#4b2142;--glow1:rgba(140,80,130,.55);--glow2:rgba(220,220,235,.25);--on:#faf6fa;--accent:#d9d4e3;--foil:linear-gradient(100deg,#9c98a8,#e6e4ee 35%,#ffffff 50%,#b5b1c2 80%);--foilText:#3a1834;--foilInk:linear-gradient(100deg,#4b2142,#8a6a90 55%,#4b2142);--medal:#6a3460;--medalText:#faf6fa;--line:rgba(217,212,227,.4);--paper:#f8f4f7;--ink:#3a1834;--wine:#6a3460;--card:#efe6ee;--line2:#dfd0dc; }
+  .t4 { --bg:#a8124f;--glow1:rgba(230,70,130,.55);--glow2:rgba(245,170,40,.35);--on:#fff6f2;--accent:#ffc857;--foil:linear-gradient(100deg,#d98a0b,#ffc857 35%,#fff0c0 50%,#eda21f 80%);--foilText:#5e0a2b;--foilInk:linear-gradient(100deg,#a8124f,#e0890b 60%,#a8124f);--medal:#7e0d3b;--medalText:#fff6f2;--line:rgba(255,200,87,.45);--paper:#fff6f2;--ink:#5e0a2b;--wine:#a8124f;--card:#fde3ea;--line2:#f7c6d4; }
+  .t5 { --bg:#262b63;--glow1:rgba(80,90,180,.5);--glow2:rgba(232,169,15,.3);--on:#fbf6ea;--accent:#f0b428;--foil:linear-gradient(100deg,#c4870a,#f3c24a 35%,#fff0bf 50%,#dca01a 80%);--foilText:#1d214d;--foilInk:linear-gradient(100deg,#262b63,#c4870a 60%,#262b63);--medal:#363d85;--medalText:#fbf6ea;--line:rgba(240,180,40,.4);--paper:#fbf6ea;--ink:#1d214d;--wine:#363d85;--card:#efe9d8;--line2:#e3d7b5; }
+  .t6 { --bg:#e9d6cb;--glow1:rgba(255,255,255,.6);--glow2:rgba(190,140,120,.25);--on:#5b3c35;--accent:#a8775f;--foil:linear-gradient(100deg,#7a4f3e,#a8775f 35%,#d6a888 50%,#8a5f4a 80%);--foilText:#fff6ef;--foilInk:linear-gradient(100deg,#6e4a40,#b98a6c 50%,#6e4a40);--medal:#f6ece5;--medalText:#7a5246;--line:rgba(168,119,95,.4);--paper:#f7efe9;--ink:#4a2f29;--wine:#8a5f52;--card:#fffaf6;--line2:#e9d6cb; }
+  .t7 { --bg:#d9604f;--glow1:rgba(255,160,140,.55);--glow2:rgba(255,220,200,.4);--on:#fff8f4;--accent:#ffe1cf;--foil:linear-gradient(100deg,#ffe3d2,#fff6ef 40%,#ffffff 50%,#ffd9c4 80%);--foilText:#6a2219;--foilInk:linear-gradient(100deg,#b8463a,#d9946f 55%,#b8463a);--medal:#b8463a;--medalText:#fff8f4;--line:rgba(255,225,207,.5);--paper:#fff7f3;--ink:#6a2219;--wine:#c4503f;--card:#ffe8df;--line2:#f8cfc2; }
+  .t8 { --bg:#d6e3ef;--glow1:rgba(255,255,255,.7);--glow2:rgba(150,180,215,.35);--on:#22325a;--accent:#4d6a9c;--foil:linear-gradient(100deg,#22325a,#4d6a9c 45%,#7f9cc8 60%,#22325a 90%);--foilText:#f5f8fc;--foilInk:linear-gradient(100deg,#22325a,#4d6a9c 50%,#22325a);--medal:#22325a;--medalText:#eef4fa;--line:rgba(77,106,156,.35);--paper:#f5f8fc;--ink:#22325a;--wine:#4d6a9c;--card:#fff;--line2:#d6e3ef; }
+  .t1 .hero, .t6 .hero, .t8 .hero { border-bottom: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Trending colours, 2026–27</h1>
+  <p>Eight new palettes from current trend reports: Pantone, The Knot's 2027 forecast, Sabyasachi, Manish Malhotra and Indian invitation trends. None of these were in the earlier pages. Tell me the letter (T1 to T8).</p>
+</header>
+
+<main class="grid">
+  <section class="opt t1">
+    <h2><span>T1</span>Cloud Dancer white &amp; merlot</h2>
+    <p class="why">Pantone's 2026 Colour of the Year (Cloud Dancer, a soft white) with merlot, The Knot's top colour for 2027. Clean, bright and very current.</p>
+    <div class="sw"><i style="background:#f4f1ea"><b>Cloud Dancer</b></i><i style="background:#6d1f3a"><b>Merlot</b></i><i style="background:#b5566f"><b>Raspberry</b></i><i style="background:#d9cfc3"><b>Linen</b></i></div>
+    <div class="phone" data-mock></div>
+  </section>
+  <section class="opt t2">
+    <h2><span>T2</span>Merlot &amp; powder blue</h2>
+    <p class="why">The Knot's named contrast pairing for 2027. Deep wine with soft powder blue and silver. Unusual and striking.</p>
+    <div class="sw"><i style="background:#5a1730"><b>Merlot</b></i><i style="background:#b9d3e8"><b>Powder blue</b></i><i style="background:#d5d9de"><b>Silver</b></i><i style="background:#f3f6f9"><b>Frost</b></i></div>
+    <div class="phone" data-mock></div>
+  </section>
+  <section class="opt t3">
+    <h2><span>T3</span>Plum &amp; silver</h2>
+    <p class="why">Plum is a top 2027 shade, and silver and cool metallics are replacing gold this season.</p>
+    <div class="sw"><i style="background:#4b2142"><b>Plum</b></i><i style="background:#d9d4e3"><b>Silver</b></i><i style="background:#a86a9a"><b>Orchid</b></i><i style="background:#f8f4f7"><b>Pearl</b></i></div>
+    <div class="phone" data-mock></div>
+  </section>
+  <section class="opt t4">
+    <h2><span>T4</span>Rani pink &amp; marigold</h2>
+    <p class="why">The royal Indian colour revival of 2026. Bold rani pink with marigold gold. Festive and joyful.</p>
+    <div class="sw"><i style="background:#a8124f"><b>Rani pink</b></i><i style="background:#ffc857"><b>Marigold</b></i><i style="background:#f7c6d4"><b>Rose</b></i><i style="background:#fff6f2"><b>Ivory</b></i></div>
+    <div class="phone" data-mock></div>
+  </section>
+  <section class="opt t5">
+    <h2><span>T5</span>Indigo &amp; turmeric</h2>
+    <p class="why">Deep indigo with turmeric yellow, part of the 2026 move back to royal Indian colours. Modern and confident.</p>
+    <div class="sw"><i style="background:#262b63"><b>Indigo</b></i><i style="background:#f0b428"><b>Turmeric</b></i><i style="background:#5a64b8"><b>Periwinkle</b></i><i style="background:#fbf6ea"><b>Cream</b></i></div>
+    <div class="phone" data-mock></div>
+  </section>
+  <section class="opt t6">
+    <h2><span>T6</span>Champagne blush &amp; oyster</h2>
+    <p class="why">Sabyasachi's current bridal palette: champagne blush and oyster. Soft, couture and very luxe.</p>
+    <div class="sw"><i style="background:#e9d6cb"><b>Champagne blush</b></i><i style="background:#d8cfc4"><b>Oyster</b></i><i style="background:#b98a6c"><b>Rose gold</b></i><i style="background:#5b3c35"><b>Cocoa</b></i></div>
+    <div class="phone" data-mock></div>
+  </section>
+  <section class="opt t7">
+    <h2><span>T7</span>Coral &amp; rose gold</h2>
+    <p class="why">Manish Malhotra's 2026 bridal colours: coral, blush and rose gold. Warm and fresh for a daytime event.</p>
+    <div class="sw"><i style="background:#d9604f"><b>Coral</b></i><i style="background:#f4cdb8"><b>Peach</b></i><i style="background:#dba58c"><b>Rose gold</b></i><i style="background:#fff7f3"><b>Shell</b></i></div>
+    <div class="phone" data-mock></div>
+  </section>
+  <section class="opt t8">
+    <h2><span>T8</span>Powder blue &amp; pearl</h2>
+    <p class="why">Powdery blues are a top 2027 colour, and Pantone's soft pastels pair with them. Light and calm, with navy text and silver.</p>
+    <div class="sw"><i style="background:#d6e3ef"><b>Powder blue</b></i><i style="background:#22325a"><b>Navy</b></i><i style="background:#c5ccd6"><b>Silver</b></i><i style="background:#f5f8fc"><b>Pearl</b></i></div>
+    <div class="phone" data-mock></div>
+  </section>
+</main>
+<p class="now">The live invitation is at <a href="/">urvish-loves-riya.vercel.app</a>.</p>
+
+<template id="mock">
+  <div class="hero">
+    <div class="bless">॥ श्री गणेशाय नमः ॥</div>
+    <div class="kick">The engagement of</div>
+    <div class="names"><span class="a">Urvish</span><span class="b"><em>&amp;</em>Riya</span></div>
+    <div class="seal"><span>U&amp;R</span></div>
+    <div class="parents">
+      <div><b>URVISH</b>Son of Ramgopal Sharma and Bhagvatiben Sharma</div><i></i>
+      <div><b>RIYA</b>Daughter of Pragneshbhai Parmar and Nitaben Parmar</div>
+    </div>
+    <div class="scratch"><div>SCRATCH TO REVEAL<small>the day we say yes</small></div></div>
+  </div>
+  <div class="page">
+    <div class="eyebrow">SAVE THE DATE</div>
+    <div class="title">The <em>Engagement</em></div>
+    <div class="tile">
+      <div class="lab">SUNDAY</div>
+      <div class="row"><span class="day">17</span><span class="mon">January<small>2027</small></span></div>
+      <div class="time">10:30 AM onwards</div>
+      <span class="btn">GET DIRECTIONS</span>
+    </div>
+    <div class="prog">
+      <div><b>11:00</b>Vidhi</div>
+      <div><b>12:00</b>Blessings &amp; Photos</div>
+      <div><b>12:30</b>Lunch</div>
+    </div>
+  </div>
+</template>
+<script>
+  const t = document.getElementById("mock");
+  document.querySelectorAll("[data-mock]").forEach((el) => el.appendChild(t.content.cloneNode(true)));
+</script>
+</body>
+</html>
